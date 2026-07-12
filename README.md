@@ -1,7 +1,6 @@
 # Learning C++ 🚀
 
-Welcome to my repository for tracking my C++ programming journey! I am using this space to store my daily practice code, logic exercises, and university preparation milestones before starting my formal CS degree.
-
+Welcome to my repository for tracking my C++ programming journey! I am using this space to store my daily practice code, logic exercises, and university preparation milestones before starting my university classes.
 ## 📚 What I'm Learning Right Now:
 * Basic Syntax & Structure
 * Input/Output (`cin`, `cout`)
