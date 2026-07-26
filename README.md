@@ -1,36 +1,18 @@
-Learning C++ 🚀
+# Learning C++ 🚀
 
 Welcome to my C++ learning repository!
 
-I'm using this repository to document my journey as I learn modern C++. It contains my practice programs, mini projects, and experiments as I build my programming skills before and during university.
+This repository documents my journey learning modern C++ through practice programs and mini projects. I am using it to build my programming skills, prepare for university, and create a portfolio of my work.
 
-📚 Current Progress
-✅ Completed
-Variables and initialization
-Input and output (cin, cout)
-Expressions and operators
-Functions
-Function parameters and arguments
-Function return values
-Local scope
-Basic program formatting and naming conventions
-Forward declarations
-Introduction to multiple code files
-Introduction to namespaces
-🚧 Currently Learning
-LearnCpp Chapter 2
+---
 
 ## 💻 Mini Projects
 
 ### ✅ [Calculator](./calculator)
 
-A simple calculator program that performs:
-- Addition
-- Subtraction
-- Multiplication
-- Division
+A simple calculator program that performs basic arithmetic operations.
 
-**Concepts practiced:**
+**Concepts used:**
 - Functions
 - Parameters
 - Return values
@@ -39,27 +21,34 @@ A simple calculator program that performs:
 
 ### ✅ [Student Report System](./student-report)
 
-A program that collects student information and calculates:
-- Total marks
-- Average marks
+A program that collects student marks and calculates total and average scores.
 
-**Concepts practiced:**
+**Concepts used:**
 - Functions
 - Function reuse
 - Returning values
-- Organising program logic
+- Program organization
 
+---
 
-More projects will be added as I continue learning.
+## 📚 Currently Learning
 
-🛠️ Tools Used
--OnlineGDB (writing and testing C++ code)
--GitHub (version control and portfolio)
-🎯 Goals
-Build a strong foundation in C++
-Create increasingly challenging projects
-Learn modern C++ practices
-Prepare for university coursework
-Build a portfolio that showcases my progress
+- Modern C++ fundamentals
+- Object-oriented programming
+- Data structures and algorithms (upcoming)
 
-Thanks for stopping by! Feel free to explore my projects as I continue learning and improving. 🚀
+---
+
+## 🛠️ Tools
+
+- OnlineGDB
+- GitHub
+
+---
+
+## 🎯 Goals
+
+- Build strong C++ fundamentals
+- Create increasingly complex projects
+- Improve problem-solving skills
+- Prepare for university and future software development opportunities
