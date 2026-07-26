@@ -19,35 +19,36 @@ Introduction to multiple code files
 Introduction to namespaces
 🚧 Currently Learning
 LearnCpp Chapter 2
-💻 Mini Projects
-✅ Calculator
+
+## 💻 Mini Projects
+
+### ✅ [Calculator](./calculator)
 
 A simple calculator program that performs:
+- Addition
+- Subtraction
+- Multiplication
+- Division
 
-Addition
-Subtraction
-Multiplication
-Division
+**Concepts practiced:**
+- Functions
+- Parameters
+- Return values
+- User input/output
 
-Concepts practiced:
 
-Functions
-Parameters
-Return values
-User input/output
-✅ Student Report System
+### ✅ [Student Report System](./student-report)
 
 A program that collects student information and calculates:
+- Total marks
+- Average marks
 
-Total marks
-Average marks
+**Concepts practiced:**
+- Functions
+- Function reuse
+- Returning values
+- Organising program logic
 
-Concepts practiced:
-
-Functions
-Function reuse
-Returning values
-Organising program logic
 
 More projects will be added as I continue learning.
 
