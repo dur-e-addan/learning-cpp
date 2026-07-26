@@ -8,7 +8,7 @@ This repository documents my journey learning modern C++ through practice progra
 
 ## 💻 Mini Projects
 
-### ✅ [Calculator](./calculator)
+### ✅ [Calculator](./calculator.cpp)
 
 A simple calculator program that performs basic arithmetic operations.
 
@@ -19,7 +19,7 @@ A simple calculator program that performs basic arithmetic operations.
 - User input/output
 
 
-### ✅ [Student Report System](./student-report)
+### ✅ [Student Report System](./student-report.cpp)
 
 A program that collects student marks and calculates total and average scores.
 
