@@ -53,8 +53,8 @@ A program that collects student information and calculates:
 More projects will be added as I continue learning.
 
 🛠️ Tools Used
-OnlineGDB (writing and testing C++ code)
-GitHub (version control and portfolio)
+-OnlineGDB (writing and testing C++ code)
+-GitHub (version control and portfolio)
 🎯 Goals
 Build a strong foundation in C++
 Create increasingly challenging projects
